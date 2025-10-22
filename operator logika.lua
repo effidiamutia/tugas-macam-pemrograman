@@ -1,0 +1,8 @@
+print(true and true)
+print(1 + 2 == 3 and true)
+print('----')
+print(false or 1 > 5)
+print(false or 5 > 2)
+print('----')
+print(not(1 > 5))
+print(not(1 < 5))
